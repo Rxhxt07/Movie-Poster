@@ -1,0 +1,204 @@
+/* Heading */
+
+h1{
+    color:brown;
+    background-color:violet;
+    border:2px solid black;
+    padding:20px;
+    margin:20px;
+    text-align:center;
+}
+
+/* Body */
+
+body{
+    background-color:aqua;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+/* Grid Layout */
+
+.gallery{
+
+    display:grid;
+
+    height:900px;
+
+    gap:20px;
+
+    grid-template-columns:1fr 1fr 1fr;
+
+    grid-template-areas:
+
+    "hero hero hero"
+    "m1 m2 m3"
+    "contact contact contact"
+    "footer footer footer";
+}
+
+/* Hero */
+
+.hero{
+
+    grid-area:hero;
+
+    background-color:blue;
+
+    color:white;
+
+    border:2px solid black;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+}
+
+/* Movie Boxes */
+
+.movie{
+
+    background-color:blue;
+
+    color:white;
+
+    border:2px solid black;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+}
+
+/* Assign Grid Areas */
+
+.movie:nth-of-type(2){
+    grid-area:m1;
+}
+
+.movie:nth-of-type(3){
+    grid-area:m2;
+}
+
+.movie:nth-of-type(4){
+    grid-area:m3;
+}
+
+/* Images */
+
+.movie img{
+
+    width:180px;
+
+    height:250px;
+
+    object-fit:cover;
+
+    border:2px solid white;
+}
+
+/* Movie Names */
+
+.movie h3{
+
+    margin-top:10px;
+}
+
+/* Contact Section */
+
+.contact{
+
+    grid-area:contact;
+
+    background-color:blue;
+
+    color:white;
+
+    border:2px solid black;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+}
+
+/* Footer */
+
+.footer{
+
+    grid-area:footer;
+
+    background-color:blue;
+
+    color:white;
+
+    border:2px solid black;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+}
+
+/* Fixed Search Box */
+
+.search{
+
+    position:fixed;
+
+    bottom:20px;
+
+    right:20px;
+
+    width:250px;
+
+    background-color:purple;
+
+    color:white;
+
+    border:2px solid black;
+
+    padding:15px;
+
+    text-align:center;
+}
+
+/* Search Input */
+
+.search input{
+
+    width:90%;
+
+    padding:8px;
+}
+
+/* Button */
+
+.search button{
+
+    width:100%;
+
+    padding:10px;
+
+    background-color:green;
+
+    color:white;
+
+    border:none;
+    cursor:pointer;
+}
+
+.search button:hover{
+
+    background-color:darkgreen;
+}
